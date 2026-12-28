@@ -26,14 +26,14 @@
   </defs>
 
   <!-- Space Black Rounded Canvas -->
-  <rect x="1.5" y="1.5" width="897" height="217" rx="26" fill="url(#proBg)" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="217" rx="26" fill="url(#proBg)" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
   <rect x="1.5" y="1.5" width="897" height="217" rx="26" fill="url(#blueHalo)"/>
   <rect x="1.5" y="1.5" width="897" height="217" rx="26" fill="url(#silverHalo)"/>
 
   <!-- Precision minimalist concentric rings on right -->
   <g transform="translate(756, 110)">
-    <circle cx="0" cy="0" r="64" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-    <circle cx="0" cy="0" r="46" stroke="rgba(255,255,255,0.1)" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="64" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    <circle cx="0" cy="0" r="46" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.2"/>
     <circle cx="0" cy="0" r="28" stroke="url(#ringGrad)" stroke-width="2.6"/>
     <circle cx="0" cy="0" r="4.5" fill="#2997FF"/>
   </g>
@@ -48,7 +48,7 @@
   <text x="58" y="160" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" fill="#A1A1A6">化繁为简，在代码、AI 与效率工具之间构建更优雅的数字日常。</text>
 
   <!-- Domain pill -->
-  <rect x="58" y="178" width="144" height="22" rx="11" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <rect x="58" y="178" width="144" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
   <circle cx="72" cy="189" r="3" fill="#30D158"/>
   <text x="82" y="193" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="11" font-weight="500" fill="#E5E5EA">light-jy.github.io</text>
 </svg>
