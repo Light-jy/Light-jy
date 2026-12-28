@@ -1,67 +1,54 @@
 <svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFF7EC"/>
-      <stop offset="55%" stop-color="#FDEEE0"/>
-      <stop offset="100%" stop-color="#F7EFE5"/>
+    <linearGradient id="proBg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0B0D"/>
+      <stop offset="55%" stop-color="#141417"/>
+      <stop offset="100%" stop-color="#1C1C21"/>
     </linearGradient>
-    <radialGradient id="sunGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 72) rotate(90) scale(135)">
-      <stop offset="0%" stop-color="#FFD479" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#FFD479" stop-opacity="0"/>
+    <radialGradient id="blueHalo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(340 240)">
+      <stop offset="0%" stop-color="#2997FF" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#2997FF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#2997FF" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="peachGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 195) rotate(90) scale(125)">
-      <stop offset="0%" stop-color="#F3A683" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#F3A683" stop-opacity="0"/>
+    <radialGradient id="silverHalo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 210) rotate(90) scale(180 260)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="titleGrad" x1="56" y1="78" x2="56" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#A1A1A6"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="700" y1="54" x2="812" y2="166" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#2997FF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.2"/>
+    </linearGradient>
   </defs>
 
-  <!-- Rounded warm card background -->
-  <rect x="2" y="2" width="896" height="216" rx="24" fill="url(#bg)" stroke="#F0DFC8" stroke-width="2"/>
-  <rect x="2" y="2" width="896" height="216" rx="24" fill="url(#sunGlow)"/>
-  <rect x="2" y="2" width="896" height="216" rx="24" fill="url(#peachGlow)"/>
+  <!-- Space Black Rounded Canvas -->
+  <rect x="1.5" y="1.5" width="897" height="217" rx="26" fill="url(#proBg)" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="217" rx="26" fill="url(#blueHalo)"/>
+  <rect x="1.5" y="1.5" width="897" height="217" rx="26" fill="url(#silverHalo)"/>
 
-  <!-- Decorative subtle dots -->
-  <circle cx="660" cy="48" r="5" fill="#E87A5D" fill-opacity="0.35"/>
-  <circle cx="688" cy="175" r="7" fill="#6B9E78" fill-opacity="0.3"/>
-  <circle cx="826" cy="156" r="10" fill="#F6C453" fill-opacity="0.45"/>
-  <circle cx="628" cy="146" r="4" fill="#E87A5D" fill-opacity="0.25"/>
-
-  <!-- Cute smiling warm sun illustration on right -->
-  <g transform="translate(756, 108)">
-    <!-- Sun rays -->
-    <g stroke="#F2AE4B" stroke-width="4" stroke-linecap="round">
-      <line x1="0" y1="-56" x2="0" y2="-45"/>
-      <line x1="0" y1="45" x2="0" y2="56"/>
-      <line x1="-56" y1="0" x2="-45" y2="0"/>
-      <line x1="45" y1="0" x2="56" y2="0"/>
-      <line x1="-40" y1="-40" x2="-32" y2="-32"/>
-      <line x1="32" y1="32" x2="40" y2="40"/>
-      <line x1="40" y1="-40" x2="32" y2="-32"/>
-      <line x1="-32" y1="32" x2="-40" y2="40"/>
-    </g>
-    <!-- Sun circle -->
-    <circle cx="0" cy="0" r="36" fill="#FFD166" stroke="#F4A261" stroke-width="3"/>
-    <!-- Cute face -->
-    <circle cx="-11" cy="-4" r="3.2" fill="#3D312A"/>
-    <circle cx="11" cy="-4" r="3.2" fill="#3D312A"/>
-    <ellipse cx="-18" cy="4" rx="4.5" ry="2.6" fill="#F28482" fill-opacity="0.55"/>
-    <ellipse cx="18" cy="4" rx="4.5" ry="2.6" fill="#F28482" fill-opacity="0.55"/>
-    <path d="M -8 6 Q 0 14 8 6" stroke="#3D312A" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+  <!-- Precision minimalist concentric rings on right -->
+  <g transform="translate(756, 110)">
+    <circle cx="0" cy="0" r="64" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    <circle cx="0" cy="0" r="46" stroke="rgba(255,255,255,0.1)" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="28" stroke="url(#ringGrad)" stroke-width="2.6"/>
+    <circle cx="0" cy="0" r="4.5" fill="#2997FF"/>
   </g>
 
-  <!-- Pill badge -->
-  <rect x="52" y="42" width="176" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.88" stroke="#EED8BE" stroke-width="1.2"/>
-  <circle cx="71" cy="57" r="5" fill="#6B9E78"/>
-  <text x="85" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#5A4B40">欢迎光临我的角落</text>
+  <!-- Eyebrow label -->
+  <text x="58" y="64" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#86868B">PERSONAL SPACE  ·  2026</text>
 
-  <!-- Main Title -->
-  <text x="52" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="800" fill="#2E2620">Hi, I'm Light-jy ✨</text>
+  <!-- Hero Name -->
+  <text x="56" y="124" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Segoe UI', sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6" fill="url(#titleGrad)">Light-jy.</text>
 
-  <!-- Subtitle -->
-  <text x="52" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="500" fill="#6E5E53">保持好奇，记录生活里的小灵感与新尝试 ☕🌿</text>
+  <!-- Minimal Subtitle -->
+  <text x="58" y="160" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" fill="#A1A1A6">化繁为简，在代码、AI 与效率工具之间构建更优雅的数字日常。</text>
 
-  <!-- Small footer accent line -->
-  <rect x="52" y="180" width="96" height="5" rx="2.5" fill="#E87A5D"/>
-  <rect x="156" y="180" width="36" height="5" rx="2.5" fill="#F6C453"/>
-  <rect x="200" y="180" width="20" height="5" rx="2.5" fill="#6B9E78"/>
+  <!-- Domain pill -->
+  <rect x="58" y="178" width="144" height="22" rx="11" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <circle cx="72" cy="189" r="3" fill="#30D158"/>
+  <text x="82" y="193" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="11" font-weight="500" fill="#E5E5EA">light-jy.github.io</text>
 </svg>
